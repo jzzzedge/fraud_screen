@@ -1,0 +1,56 @@
+_meta:
+  description: Fraud screen default thresholds
+  version: '1.0'
+check_benford_first_digit:
+  magnitude_range: 2.0
+  min_values: 30
+  risk_points: 15
+check_repeated_error_values:
+  min_points: 4
+  risk_points: 15
+check_sem_sd_n:
+  risk_points: 25
+  tolerance: 0.02
+check_terminal_digit_uniformity:
+  chi_square_p: 0.01
+  max_digit_share: 0.35
+  min_values: 20
+  risk_points: 15
+  zero_five_share: 0.45
+detect_constant_offsets:
+  min_points: 4
+  risk_points: 35
+  tolerance: 0.001
+detect_constant_ratios:
+  min_points: 4
+  risk_points: 35
+  tolerance: 0.001
+detect_exact_duplicate_vectors:
+  min_points: 4
+  risk_points: 40
+detect_low_residual_variance:
+  min_points: 5
+  r2_threshold: 0.995
+  risk_points: 20
+detect_near_perfect_linear_relationship:
+  min_points: 4
+  r2_threshold: 0.999
+  risk_points: 25
+detect_overly_smooth_monotonic_trend:
+  min_points: 5
+  r2_threshold: 0.995
+  risk_points: 20
+detect_rounded_duplicate_vectors:
+  decimals:
+  - 2
+  - 3
+  min_points: 5
+  risk_points: 30
+detect_similar_zscore_patterns:
+  corr_threshold: 0.995
+  exclude_column_types:
+  - coordinate_column
+  - index_column
+  - rank_column
+  min_points: 5
+  risk_points: 25
