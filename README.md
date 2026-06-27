@@ -1,5 +1,5 @@
 # fraud_screen
-🌐 **Live Demo:** https://fraudscreen-enwajwuqeykfe4prwaw8z7.streamlit.app
+🌐 **Live Demo:**https://fraudscreen-enwajvuqeykfe4prwaw8z7.streamlit.app/
 **Research Source Data Numerical Anomaly Screening Demo**
 
 fraud_screen is a Streamlit-based demo for screening numerical anomaly patterns in scientific paper Source Data. It helps reviewers, editors, research integrity teams, and meta-researchers inspect uploaded Source Data files, identify selected numerical patterns, and organize manual review priorities.
